@@ -9,7 +9,7 @@
 | Secret values omitted from findings | `[PASS]` — tests assert matched private path is not present in finding representation |
 | No network/telemetry | `[PASS]` by code review; standard-library file reads only |
 | Target repo mutation | `[NOT RUN]` by design; gate is read-only |
-| GitHub Actions | `[PENDING]` — Ubuntu Python 3.12 workflow included |
+| GitHub Actions | `[PASS]` — Ubuntu Python 3.12 workflow passed on commit `6f30c50` |
 
 Limitations: regex redaction is a backstop; evidence validation checks shape,
 not truth; generic zero-finding scans do not prove anonymity. The environment
