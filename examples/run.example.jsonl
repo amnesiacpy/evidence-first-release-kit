@@ -1,0 +1,2 @@
+{"schema":"example.evidence.v1","timestamp":"2026-01-01T00:00:00.000Z","runId":"0123456789abcdef0123456789abcdef","outcome":"STARTED","message":"Synthetic placeholder-only example."}
+{"schema":"example.evidence.v1","timestamp":"2026-01-01T00:00:00.100Z","runId":"0123456789abcdef0123456789abcdef","outcome":"COMPLETED","message":"Synthetic placeholder-only example."}

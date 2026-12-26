@@ -1,0 +1,7 @@
+{
+  "schema": "example.evidence.v1",
+  "required_files": ["README.md", "LICENSE", "examples/run.example.jsonl"],
+  "forbidden_paths": [".env", "secrets"],
+  "evidence_examples": ["examples/run.example.jsonl"],
+  "allowed_email_domains": ["users.noreply.github.com"]
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+private-patterns.txt
+*.private.json
+evidence/
+*.log
+.env
+.env.*
